@@ -62,6 +62,7 @@ def build():
         blocks += section(head(f"Arquivo · {ano}", f"<em>{ano}</em>") + f'<div class="eds stagger">{cards_}</div>', "ink2" if ano=="2025" else "")
     b = hero("8 · Edições", "Histórias que <em>continuam</em>.", "A memória de todas as edições do Iron Week: da edição piloto de 2024 à primeira edição mista, em 2026. Same days, aftermovies e fotos de quem já viveu a experiência.", S+"grupo-feminino.webp", ["15 edições","2024 · 2025 · 2026"], btn("Próximas datas 2027","/proximas-datas/"))
     b += blocks
+    b += bridge("4.2 · Comunidade", "Viveu uma dessas edições? Ative o acesso à comunidade da sua turma.", "Como entrar", "/comunidade/como-entrar/", S+"varie-2.webp")
     b += cta("A próxima história começa em <em>2027</em>.", "Mista em fevereiro, feminina em março e masculina em maio.", "8 Edições", S+"horizon.webp", ("Ver próximas datas","/proximas-datas/"))
     P["edicoes"] = page("edicoes","Edições","Arquivo de todas as edições do Iron Week: 2024, 2025 e 2026.",b,"edicoes","8 Edições",S+"grupo-feminino.webp")
     return P

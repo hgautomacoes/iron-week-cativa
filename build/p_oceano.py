@@ -71,6 +71,7 @@ def build():
         ("Um grupo pequeno","24 participantes por edição: o espaço comporta a intimidade necessária para relações genuínas."),
         ("Retorno com consciência","A pausa não é fuga: é observar a vida de outro ponto para voltar a ela com mais clareza.")]))
     b += section(split("Endereço", "Eco Hotel <em>Oceanomare</em>.", "<p class='lead'>Rodovia João Gualberto Soares, 5158 · Rio Vermelho · Florianópolis · SC.</p><p class='muted' style='margin-top:12px'>O Oceanomare é administrado por Andrea De Socio, idealizador do Iron Week e criador do Método Iron.</p>", S+"vetrine-6.webp", extra=f'<div class="btns rv d3">{btn("Como funciona o Iron Week", sc("como"), "ghost")}</div>'), "paper")
+    b += bridge("1.1 · A experiência", "O habitat é o cenário. A experiência é o que acontece nele em três dias.", "Conhecer a experiência", "/experiencia/", S+"octogono-3.webp")
     b += nx("espaco","agora","natureza")
     b += cta("Viva o Método Iron no seu <em>habitat</em>.", "Escolha sua edição de 2027 e fale com a equipe.", "2.6 Oceanomare · Habitat", S+"quadra.webp", ("Próximas datas","/proximas-datas/"))
     P["oceanomare/habitat"] = page("oceanomare/habitat","Oceanomare · O habitat do Método","O Eco Hotel Oceanomare não é apenas hospedagem: é o habitat do Método Iron, em Florianópolis.",b,"oceano","2.6 Oceanomare · Habitat",S+"oceanomare.webp")

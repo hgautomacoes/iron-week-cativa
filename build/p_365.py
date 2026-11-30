@@ -43,7 +43,8 @@ def build():
     meses = "".join(f'<a class="card oct" href="{h}"><span class="k">{m}</span><h3>{t}</h3><p>{p}</p><span class="go">↗</span></a>' for m,t,p,h in MESES)
     b = hero("7.3 · Iron 365", "Um ano, doze temas, uma <em>direção</em>.", "Cada mês, a Comunidade Iron se dedica a um tema do Método. Uma ferramenta, uma reflexão e uma prática para levar para a semana.", S+"horizon.webp", short=True)
     b += section(head("O ciclo anual", "O calendário do <em>Iron 365</em>.", "Os temas acompanham o ano: planejar em janeiro, fazer o balanço em dezembro.") + f'<div class="grid g3 stagger">{meses}</div>')
-    b += nx("ritual-semanal","praticas-diarias","")
+    b += bridge("4.1 · Comunidade", "Cada tema do mês ganha vida na conversa com quem já viveu o Iron Week.", "Ir para a Comunidade", "/comunidade/", S+"grupo-feminino.webp")
+    b += nexts([("2.6","O habitat do Método","/oceanomare/habitat/",S+"oceanomare.webp"),("4.1","Comunidade Iron","/comunidade/",S+"grupo-feminino.webp"),("7.4","O ritual semanal","/iron-365/ritual-semanal/",S+"varie-3.webp")], "Continue no Iron 365")
     b += cta("Comece pelo tema que mais faz <em>sentido</em> hoje.", "E viva todos eles em três dias de imersão.", "7.3 Iron 365 · Ciclo anual", S+"horizon.webp", ("Ferramentas Iron", sc("ferramentas")))
     P["iron-365/ciclo-anual"] = page("iron-365/ciclo-anual","Um ano, doze temas","O calendário anual do Iron 365: um tema do Método Iron a cada mês.",b,"iron365","7.3 Iron 365",S+"horizon.webp")
 

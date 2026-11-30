@@ -27,7 +27,7 @@ def sc(key):
     return f"{CATIVA}/showcase/{SC[key]}"
 
 def wa(origem, extra=""):
-    msg = f"Olá! Vim pela Comunidade Iron Week, na página {origem}, e quero participar do Iron Week 2027."
+    msg = f"Olá! Vim pela Comunidade Iron Week, na página {origem}, e quero garantir minha vaga no Iron Week 2027."
     if extra: msg = extra
     return f"https://wa.me/{WHATS}?text=" + urllib.parse.quote(msg)
 
@@ -131,18 +131,21 @@ def gallery(paths):
 def faq(items):
     return '<div class="faq stagger">' + "".join(f'<details class="oct"><summary>{E(q)}</summary><div class="ans">{a}</div></details>' for q, a in items) + '</div>'
 
+def bridge(kicker, text, label, href, image):
+    return f'''<section class="section ink2" style="padding:56px 0"><div class="wrap"><a class="nx oct" href="{E(href)}" style="aspect-ratio:auto;min-height:220px;padding:34px"><img src="{image}" alt="" loading="lazy"><div><small>{E(kicker)}</small><b style="font-size:clamp(22px,3vw,34px);display:block;max-width:26ch">{text}</b><span class="btn ghost" style="margin-top:18px">{E(label)} {ARROW}</span></div></a></div></section>'''
+
 def nexts(items, title="Continue explorando"):
     cards_ = "".join(f'<a class="nx oct" href="{E(h)}"><img src="{im}" alt="" loading="lazy"><div><small>{E(k)}</small><b>{E(t)}</b></div></a>' for k, t, h, im in items)
     return section(head("Próximos passos", title) + f'<div class="next stagger">{cards_}</div>', "ink2")
 
 def cta(title, text, origem, image, secondary=None):
     sec = btn(secondary[0], secondary[1], "ghost") if secondary else ""
-    return f'''<section class="cta"><div class="bg"><img src="{image}" alt="" loading="lazy"></div><div class="wrap"><p class="tag rv"><i></i>Iron Week 2027</p><h2 class="words">{title}</h2><p class="lead rv d2">{text}</p><div class="btns rv d3">{btn("Quero participar", wa(origem), "primary", WA_ICON+ARROW, True)}{sec}</div></div></section>'''
+    return f'''<section class="cta"><div class="bg"><img src="{image}" alt="" loading="lazy"></div><div class="wrap"><p class="tag rv"><i></i>Iron Week 2027</p><h2 class="words">{title}</h2><p class="lead rv d2">{text}</p><div class="btns rv d3">{btn("Quero garantir minha vaga 2027", wa(origem), "primary", WA_ICON+ARROW, True)}{sec}</div></div></section>'''
 
 def page(slug, title, desc, body, back_key, origem, og_image="/assets/img/site/horizon.webp", sticky=True):
     back = sc(back_key)
     bname = SC_NAMES[back_key]
-    st = f'<div class="sticky">{btn("Quero participar", wa(origem), "primary", WA_ICON, True)}</div>' if sticky else ""
+    st = f'<div class="sticky">{btn("Garantir minha vaga 2027", wa(origem), "primary", WA_ICON, True)}</div>' if sticky else ""
     return f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{E(title)} · Iron Week</title><meta name="description" content="{E(desc)}"><meta name="theme-color" content="#131a16">

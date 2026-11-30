@@ -54,6 +54,7 @@ def build():
     body += section(split("O que o Iron Week não é", "Não é competição. Não é <em>fórmula pronta</em>.",
         "<p class='lead'>O Iron Week não promete mudar ninguém por meio de um método universal. Oferece experiências, perguntas, ferramentas e ambiente. A escolha e a responsabilidade continuam pertencendo a você.</p>" + checks(["Não é competição física entre participantes","Não são férias passivas nem palestra motivacional","Não é uma coleção aleatória de atividades","É uma experiência real, com reflexão e aplicação prática"]),
         S+"respiracao-1.webp", rev=True))
+    body += bridge("5.1 · Método Iron", "Por trás de cada atividade existe uma pergunta: há coerência entre o que você declara e como vive?", "Entender o Método Iron", "/metodo/", S+"octogono.webp")
     body += nexts([("1.2","Próximas datas","/proximas-datas/",S+"horizon.webp"),("1.5","Cronograma","/cronograma/",S+"gelo.webp"),("Método","O Método Iron","/metodo/",S+"octogono.webp")])
     body += cta("Viva o Iron Week em <em>2027</em>.", "Três edições em Florianópolis. Escolha a data que faz sentido para você e fale com a equipe.", "1.1 A experiência", S+"jump.webp", ("Ver valores e pagamentos","/valores/"))
     pages["experiencia"] = page("experiencia","A experiência","Três dias fora do automático: movimento, filosofia, natureza e recovery conectados pelo Método Iron.",body,"como","1.1 A experiência", S+"octogono-3.webp")
@@ -126,6 +127,7 @@ def build():
     body += section(split("Sobre a intensidade", "Intensidade e pausa pertencem ao <em>mesmo método</em>.",
         "<p class='lead'>O desafio não é competição entre participantes, mas oportunidade de presença, percepção e superação pessoal. As práticas têm intensidade adaptada e respeitam os limites de cada pessoa.</p>",
         S+"temazcal-4.webp", rev=True), "paper")
+    body += bridge("3.7 · Temazcal", "A sexta-feira começa às 6h, no calor e no escuro do temazcal.", "Conhecer o temazcal", "/pessoas/temazcal/", S+"temazcal-4.webp")
     body += nexts([("Pessoas","Quem conduz a experiência",sc("pessoas"),S+"rangel.webp"),("1.2","Próximas datas","/proximas-datas/",S+"horizon.webp"),("Método","O Método Iron","/metodo/",S+"octogono.webp")])
     body += cta("Viva cada um desses <em>momentos</em>.", "Fale com a equipe e garanta seu lugar em uma das edições de 2027.", "1.5 Cronograma", S+"movement.webp", ("Ver valores","/valores/"))
     pages["cronograma"] = page("cronograma","Cronograma","A programação de referência do Iron Week 2027, de quinta a domingo, no Eco Hotel Oceanomare.",body,"como","1.5 Cronograma",S+"gelo.webp")

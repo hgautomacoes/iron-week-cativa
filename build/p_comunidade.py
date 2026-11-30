@@ -17,6 +17,7 @@ def build():
         {"img":S+"varie-2.webp","k":"4.2","h":"Como entrar","p":"Apresente-se e entre na comunidade da sua edição.","href":"/comunidade/como-entrar/"},
         {"img":S+"octogono.webp","k":"4.3","h":"Ativações","p":"Os rituais que mantêm a comunidade viva o ano todo.","href":"/comunidade/ativacoes/"},
         {"img":S+"varie-3.webp","k":"4.4","h":"Convivência","p":"As diretrizes que cuidam do espaço de todos.","href":"/comunidade/convivencia/"}]))
+    b += bridge("8 · Edições", "Reviva a sua edição: same days, aftermovies e fotos de cada turma.", "Abrir o arquivo das edições", "/edicoes/", S+"horizon.webp")
     b += section(quote("O verdadeiro legado não é o que deixamos, mas o que acendemos nos outros.", "Apostila Iron Week · A Comunidade e o Legado"), "forest")
     b += cta("Ainda não viveu o Iron Week? <em>Comece em 2027</em>.", "Viva a imersão e entre para a comunidade da sua edição.", "4.1 Comunidade", S+"horizon.webp", ("Próximas datas","/proximas-datas/"))
     P["comunidade"] = page("comunidade","Comunidade Iron","A Comunidade Iron: comunidade geral e uma comunidade para cada edição do Iron Week.",b,"comunidade","4.1 Comunidade",S+"grupo-feminino.webp")
