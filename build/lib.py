@@ -16,7 +16,9 @@ SC = {  # vitrines da Cativa
     "edicoes": "c2023374-40a7-41a0-ae10-08dedd19caec",
     "patrocinadores": "6429b001-eb0b-48ed-a04f-08de9e3ce98e",
 }
-GROUP_GERAL = "bb6771c0-5a93-4a3d-a6ef-08deaecaa070"
+GROUP_GERAL = "e7f5034c-7c7b-4da2-d1be-08deb4603513"  # Interação Geral | Feed
+GROUPS = {"abra":"2336682b-0146-4c97-2286-08df2ea263cd","novidades":"bb6771c0-5a93-4a3d-a6ef-08deaecaa070","comece":"e8a3802f-3f08-42e9-6404-08de625d5c00","apresente":"e6950432-6fbb-4f59-83f2-08de61cfd1ff","regras":"4963b5a9-55af-4597-d95b-08de6252d6e1","chat":"d97ca59c-e299-4312-5c4f-08df2ea230d6","feed":"e7f5034c-7c7b-4da2-d1be-08deb4603513"}
+def grp(k): return f"{CATIVA}/group/{GROUPS[k]}"
 SC_NAMES = {"home": "Início", "como": "Como funciona", "oceano": "Oceanomare", "pessoas": "Pessoas",
             "comunidade": "Comunidade", "metodo": "Método Iron", "ferramentas": "Ferramentas Iron",
             "iron365": "Iron 365", "edicoes": "Edições", "patrocinadores": "Patrocinadores"}

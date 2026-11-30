@@ -4,11 +4,14 @@ S = "/assets/img/site/"
 def build():
     P = {}
     G = f"{CATIVA}/group/{GROUP_GERAL}"
-    b = hero("4.1 · Comunidade", "A força que continua depois da <em>experiência</em>.", "A Comunidade Iron reúne quem já viveu o Iron Week e quem está se preparando para viver. Vínculos, linguagem comum, perguntas, aprendizados e ferramentas que permanecem depois de cada edição.", S+"grupo-feminino.webp", ["Comunidade geral","Uma comunidade por edição","Iron 365"], btn("Entrar na comunidade geral", G))
+    b = hero("4.1 · Comunidade", "A força que continua depois da <em>experiência</em>.", "A Comunidade Iron reúne quem já viveu o Iron Week e quem está se preparando para viver. Vínculos, linguagem comum, perguntas, aprendizados e ferramentas que permanecem depois de cada edição.", S+"grupo-feminino.webp", ["Comunidade geral","Uma comunidade por edição","Iron 365"], btn("Abra aqui: ativar meus acessos", grp("abra")))
     b += section(split("Por que existe", "Sozinhos vamos rápido. Juntos vamos <em>longe</em>.", "<p class='lead'>O que foi despertado no Oceanomare precisa ser mantido vivo, e a melhor forma de fazer isso é junto. Aquilo que explicamos aos outros se torna parte de nós: ensinar é praticar.</p><p class='muted' style='margin-top:14px'>A comunidade promove conexão, pertencimento e continuidade, mas não substitui a responsabilidade individual.</p>", S+"temazcal-4.webp"))
     b += section(head("Como está organizada", "Uma casa comum e um espaço para <em>cada edição</em>.") + cards([
-        {"icon":"people","k":"Comunidade geral","h":"Todos os participantes","p":"O espaço único que reúne todas as pessoas que viveram o Iron Week, de todas as edições.","href":G},
-        {"icon":"calendar","k":"Comunidades por edição","h":"A sua turma","p":"Cada edição realizada tem o seu espaço: a edição piloto, a primeira feminina, a primeira mista, e assim por diante.","href":"/comunidade/como-entrar/"},
+        {"icon":"spark","k":"Iniciação","h":"Abra aqui","p":"O primeiro passo: identificar a edição que você viveu e ativar seus acessos.","href":grp("abra")},
+        {"icon":"book","k":"Base","h":"Comece por aqui","p":"Apresente-se, conheça as regras e a cultura da comunidade e as redes oficiais.","href":grp("comece")},
+        {"icon":"people","k":"Interações","h":"A comunidade geral","p":"Feed e chat que reúnem todas as pessoas que viveram o Iron Week, de todas as edições.","href":G},
+        {"icon":"calendar","k":"Veteranos","h":"A sua turma","p":"Um espaço para cada edição: Embaixadores (Imersão Inaugural), Veteranos 2025 e Veteranos 2026.","href":"/comunidade/como-entrar/"},
+        {"icon":"leaf","k":"Oceanomare","h":"O habitat do método","p":"Conteúdos sobre o espaço, a natureza, o recovery e a gastronomia.","href":sc("oceano")},
         {"icon":"compass","k":"Iron 365","h":"A prática contínua","p":"Tema do mês, ritual semanal e práticas diárias para manter o método vivo.","href":sc("iron365")}]), "ink2")
     b += section(head("Próximos passos", "Três caminhos para <em>participar</em>.") + cards([
         {"img":S+"varie-2.webp","k":"4.2","h":"Como entrar","p":"Apresente-se e entre na comunidade da sua edição.","href":"/comunidade/como-entrar/"},
@@ -19,13 +22,13 @@ def build():
     P["comunidade"] = page("comunidade","Comunidade Iron","A Comunidade Iron: comunidade geral e uma comunidade para cada edição do Iron Week.",b,"comunidade","4.1 Comunidade",S+"grupo-feminino.webp")
 
     b = hero("4.2 · Comunidade", "Apresente-se e encontre a sua <em>turma</em>.", "Em poucos passos, você entra na comunidade geral e na comunidade da edição que viveu.", S+"varie-2.webp", short=True)
-    b += section(steps([("Complete o seu perfil na Cativa","Foto, nome e cidade ajudam a reconhecer quem esteve com você no Oceanomare."),
-        ("Faça a sua apresentação no feed","Use o modelo abaixo. A apresentação é o primeiro depósito na conta corrente emocional da comunidade."),
-        ("Indique a sua edição","Informe o mês, o ano e o tipo da edição que você viveu (por exemplo: Março 2026 · Feminina)."),
-        ("Entre na comunidade da sua edição","A equipe Iron Week confirma a sua participação e libera o acesso ao espaço da sua turma."),
-        ("Participe do Iron 365","Acompanhe o tema do mês e compartilhe a sua prática.")]))
+    b += section(steps([("Abra aqui: identifique a sua edição","No espaço Iniciação pendente, informe o mês, o ano e o tipo da edição que você viveu (por exemplo: Março 2026 · Feminina) e ative seus acessos."),
+        ("Complete o seu perfil","Foto, nome e cidade ajudam a reconhecer quem esteve com você no Oceanomare."),
+        ("Apresente-se","Use o modelo abaixo no grupo Apresente-se. A apresentação é o primeiro depósito na conta corrente emocional da comunidade."),
+        ("Entre na comunidade da sua edição","A equipe Iron Week confirma a sua participação e libera o espaço da sua turma em Veteranos 2025, Veteranos 2026 ou Embaixadores."),
+        ("Participe da comunidade geral e do Iron 365","Interaja no feed e no chat gerais e acompanhe o tema do mês.")]))
     b += section('<div class="split"><div><p class="tag rv"><i></i>Modelo de apresentação</p><h2 class="words">Copie, complete e <em>publique</em>.</h2><p class="lead rv d2">Cinco linhas são suficientes. O importante é a verdade, não o tamanho.</p></div><div class="card oct rv" style="font-size:16px;line-height:1.9"><p><b>Nome e cidade:</b> …</p><p><b>Minha edição:</b> mês, ano e tipo</p><p><b>Uma palavra que define o que vivi:</b> …</p><p><b>O que levei para a minha rotina:</b> …</p><p><b>O que busco na comunidade:</b> …</p></div></div>', "paper")
-    b += section(f'<div class="btns rv">{btn("Ir para o feed da comunidade", f"{CATIVA}/group/{GROUP_GERAL}")}{btn("Falar com a equipe", wa("4.2 Comunidade","Olá! Vim pela Comunidade Iron Week e quero entrar na comunidade da minha edição."), "ghost", WA_ICON, True)}</div>')
+    b += section(f'<div class="btns rv">{btn("Abra aqui: ativar meus acessos", grp("abra"))}{btn("Apresente-se", grp("apresente"), "ghost")}{btn("Falar com a equipe", wa("4.2 Comunidade","Olá! Vim pela Comunidade Iron Week e quero entrar na comunidade da minha edição."), "ghost", WA_ICON, True)}</div>')
     b += nexts([("4.3","Ativações","/comunidade/ativacoes/",S+"octogono.webp"),("4.4","Convivência","/comunidade/convivencia/",S+"varie-3.webp"),("Edições","O arquivo das edições",sc("edicoes"),S+"grupo-feminino.webp")])
     P["comunidade/como-entrar"] = page("comunidade/como-entrar","Como entrar na comunidade","Passo a passo para se apresentar e entrar na comunidade da sua edição do Iron Week.",b,"comunidade","4.2 Comunidade · Como entrar",S+"varie-2.webp", sticky=False)
 
@@ -50,6 +53,7 @@ def build():
         {"k":"05","h":"Gentileza","p":"Discorde sem ferir. Corrija sem humilhar."},
         {"k":"06","h":"Paz","p":"Política, religião e temas polêmicos ficam fora do espaço comum. O foco é o desenvolvimento pessoal."}], 3))
     b += section(split("Cuidado e responsabilidade", "A comunidade não substitui a <em>responsabilidade individual</em>.", checks(["Conteúdos de terceiros só com autorização","Fotos de participantes só com consentimento","Nenhuma promessa de resultado ou orientação médica","A equipe Iron Week modera o espaço para manter o propósito"]), S+"temazcal-2.webp", rev=True), "paper")
+    b += section(f'<div class="btns rv">{btn("Regras e Cultura da comunidade", grp("regras"))}</div>')
     b += nexts([("4.2","Como entrar","/comunidade/como-entrar/",S+"varie-2.webp"),("4.3","Ativações","/comunidade/ativacoes/",S+"octogono.webp"),("6.5","Palavras Íntegras","/ferramentas/palavras-integras/",S+"varie-3.webp")])
     P["comunidade/convivencia"] = page("comunidade/convivencia","Convivência","As diretrizes de convivência da Comunidade Iron, inspiradas nas Palavras Íntegras.",b,"comunidade","4.4 Comunidade · Convivência",S+"varie-3.webp", sticky=False)
     return P
