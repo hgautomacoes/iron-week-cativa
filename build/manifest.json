@@ -1,0 +1,459 @@
+{
+ "como": {
+  "cards": [
+   {
+    "name": "1.2 Próximas datas",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/proximas-datas/",
+    "cover": "/home/claude/iron-week-cativa/covers/c1-2.jpg",
+    "tags": [
+     "datas",
+     "2027",
+     "edições",
+     "agenda"
+    ]
+   },
+   {
+    "name": "1.3 Valores e pagamentos",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/valores/",
+    "cover": "/home/claude/iron-week-cativa/covers/c1-3.jpg",
+    "tags": [
+     "valores",
+     "preço",
+     "pagamento",
+     "lote"
+    ]
+   }
+  ]
+ },
+ "oceano": {
+  "cards": [
+   {
+    "name": "2.6 O habitat do Método",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/oceanomare/habitat/",
+    "cover": "/home/claude/iron-week-cativa/covers/c2-6.jpg",
+    "tags": [
+     "oceanomare",
+     "hotel",
+     "habitat",
+     "florianópolis"
+    ]
+   }
+  ]
+ },
+ "pessoas": {
+  "cards": [
+   {
+    "name": "3.7 Temazcal",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/pessoas/temazcal/",
+    "cover": "/home/claude/iron-week-cativa/covers/c3-7.jpg",
+    "tags": [
+     "temazcal",
+     "professores",
+     "pessoas"
+    ]
+   }
+  ]
+ },
+ "comunidade": {
+  "cards": [
+   {
+    "name": "4.1 Comunidade Iron",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/comunidade/",
+    "cover": "/home/claude/iron-week-cativa/covers/c4-1.jpg",
+    "tags": [
+     "comunidade",
+     "participantes"
+    ]
+   },
+   {
+    "name": "4.2 Como entrar",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/comunidade/como-entrar/",
+    "cover": "/home/claude/iron-week-cativa/covers/c4-2.jpg",
+    "tags": [
+     "cadastro",
+     "apresentação",
+     "edição"
+    ]
+   },
+   {
+    "name": "4.3 Ativações",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/comunidade/ativacoes/",
+    "cover": "/home/claude/iron-week-cativa/covers/c4-3.jpg",
+    "tags": [
+     "ativações",
+     "encontros",
+     "desafios"
+    ]
+   },
+   {
+    "name": "4.4 Convivência",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/comunidade/convivencia/",
+    "cover": "/home/claude/iron-week-cativa/covers/c4-4.jpg",
+    "tags": [
+     "regras",
+     "convivência",
+     "diretrizes"
+    ]
+   }
+  ],
+  "banner": "/home/claude/iron-week-cativa/covers/b04.jpg"
+ },
+ "metodo": {
+  "cards": [
+   {
+    "name": "5.1 O Método Iron",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/metodo/",
+    "cover": "/home/claude/iron-week-cativa/covers/c5-1.jpg",
+    "tags": [
+     "método",
+     "filosofia"
+    ]
+   },
+   {
+    "name": "5.2 Eudaimonia",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/metodo/eudaimonia/",
+    "cover": "/home/claude/iron-week-cativa/covers/c5-2.jpg",
+    "tags": [
+     "eudaimonia",
+     "virtudes",
+     "aristóteles"
+    ]
+   },
+   {
+    "name": "5.3 Corpo, mente e espírito",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/metodo/corpo-mente-espirito/",
+    "cover": "/home/claude/iron-week-cativa/covers/c5-3.jpg",
+    "tags": [
+     "corpo",
+     "mente",
+     "espírito"
+    ]
+   },
+   {
+    "name": "5.4 Estímulo e resposta",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/metodo/estimulo-e-resposta/",
+    "cover": "/home/claude/iron-week-cativa/covers/c5-4.jpg",
+    "tags": [
+     "frankl",
+     "resposta",
+     "presença"
+    ]
+   },
+   {
+    "name": "5.5 Chronos e Kairos",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/metodo/chronos-e-kairos/",
+    "cover": "/home/claude/iron-week-cativa/covers/c5-5.jpg",
+    "tags": [
+     "tempo",
+     "kairos",
+     "chronos"
+    ]
+   },
+   {
+    "name": "5.6 Jornada do herói",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/metodo/jornada-do-heroi/",
+    "cover": "/home/claude/iron-week-cativa/covers/c5-6.jpg",
+    "tags": [
+     "herói",
+     "retorno",
+     "legado"
+    ]
+   }
+  ],
+  "banner": "/home/claude/iron-week-cativa/covers/b05.jpg"
+ },
+ "ferramentas": {
+  "cards": [
+   {
+    "name": "6.1 Caixa de ferramentas",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-1.jpg",
+    "tags": [
+     "ferramentas",
+     "apostila",
+     "pdf"
+    ]
+   },
+   {
+    "name": "6.2 Conta Corrente Emocional",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/conta-corrente-emocional/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-2.jpg",
+    "tags": [
+     "conta corrente emocional",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.3 Matriz de Eisenhower",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/matriz-de-eisenhower/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-3.jpg",
+    "tags": [
+     "matriz de eisenhower",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.4 Efeito Michelangelo",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/efeito-michelangelo/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-4.jpg",
+    "tags": [
+     "efeito michelangelo",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.5 Palavras Íntegras",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/palavras-integras/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-5.jpg",
+    "tags": [
+     "palavras íntegras",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.6 Oráculo de Delfos",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/oraculo-de-delfos/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-6.jpg",
+    "tags": [
+     "oráculo de delfos",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.7 As 7 dependências",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/sete-dependencias/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-7.jpg",
+    "tags": [
+     "as 7 dependências",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.8 Divide et Impera",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/divide-et-impera/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-8.jpg",
+    "tags": [
+     "divide et impera",
+     "ferramenta"
+    ]
+   },
+   {
+    "name": "6.9 Ikigai",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/ferramentas/ikigai/",
+    "cover": "/home/claude/iron-week-cativa/covers/c6-9.jpg",
+    "tags": [
+     "ikigai",
+     "ferramenta"
+    ]
+   }
+  ],
+  "banner": "/home/claude/iron-week-cativa/covers/b06.jpg"
+ },
+ "iron365": {
+  "cards": [
+   {
+    "name": "7.1 Iron 365",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/iron-365/",
+    "cover": "/home/claude/iron-week-cativa/covers/c7-1.jpg",
+    "tags": [
+     "iron 365",
+     "continuidade"
+    ]
+   },
+   {
+    "name": "7.2 Cinco práticas",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/iron-365/praticas-diarias/",
+    "cover": "/home/claude/iron-week-cativa/covers/c7-2.jpg",
+    "tags": [
+     "hábitos",
+     "rotina",
+     "práticas"
+    ]
+   },
+   {
+    "name": "7.3 Um ano, doze temas",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/iron-365/ciclo-anual/",
+    "cover": "/home/claude/iron-week-cativa/covers/c7-3.jpg",
+    "tags": [
+     "calendário",
+     "tema do mês"
+    ]
+   },
+   {
+    "name": "7.4 Ritual semanal",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/iron-365/ritual-semanal/",
+    "cover": "/home/claude/iron-week-cativa/covers/c7-4.jpg",
+    "tags": [
+     "ritual",
+     "revisão",
+     "semana"
+    ]
+   }
+  ],
+  "banner": "/home/claude/iron-week-cativa/covers/b07.jpg"
+ },
+ "edicoes": {
+  "cards": [
+   {
+    "name": "2024 · Dezembro masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2024-dezembro-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-1Dez2024M.jpg",
+    "tags": [
+     "edições",
+     "2024",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2025 · Março feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-marco-feminina-piloto/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-P_Mar2025F.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2025 · Março masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-marco-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-2Mar2025M.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2025 · Maio feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-maio-feminina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-3Mai2025F.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2025 · Maio masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-maio-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-4Mai2025M.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2025 · Agosto masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-agosto-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-5Ago2025M.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2025 · Setembro feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-setembro-feminina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-6Set2025F.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2025 · Outubro masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-outubro-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-7Out2025M.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2025 · Outubro feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2025-outubro-feminina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-8Out2025F.jpg",
+    "tags": [
+     "edições",
+     "2025",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2026 · Março feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2026-marco-feminina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-9Mar2026F.jpg",
+    "tags": [
+     "edições",
+     "2026",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2026 · Abril masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2026-abril-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-10Abr2026M.jpg",
+    "tags": [
+     "edições",
+     "2026",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2026 · Maio feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2026-maio-feminina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-11Mai2026F.jpg",
+    "tags": [
+     "edições",
+     "2026",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2026 · Junho misto",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2026-junho-mista/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-12Jun2026Mi.jpg",
+    "tags": [
+     "edições",
+     "2026",
+     "mista"
+    ]
+   },
+   {
+    "name": "2026 · Agosto masculino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2026-agosto-masculina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-13Ago2026M.jpg",
+    "tags": [
+     "edições",
+     "2026",
+     "masculina"
+    ]
+   },
+   {
+    "name": "2026 · Outubro feminino",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/edicoes/2026-outubro-feminina/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-14Out2026F.jpg",
+    "tags": [
+     "edições",
+     "2026",
+     "feminina"
+    ]
+   },
+   {
+    "name": "2027 · Próximas datas",
+    "url": "https://iron-week-cativa.hg-automacoes.workers.dev/proximas-datas/",
+    "cover": "/home/claude/iron-week-cativa/covers/ce-2027.jpg",
+    "tags": [
+     "2027",
+     "datas"
+    ]
+   }
+  ],
+  "banner": "/home/claude/iron-week-cativa/covers/b08.jpg"
+ }
+}

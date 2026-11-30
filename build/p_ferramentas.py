@@ -3,7 +3,7 @@ S = "/assets/img/site/"
 PDF = "/ferramentas/apostila-iron-week.pdf"
 
 T = [  # slug, num, nome, subtítulo, imagem, lead, blocos(cards), passos/perguntas, citação
- ("conta-corrente-emocional","6.2","Conta Corrente Emocional","Construir confiança e presença nas relações.",S+"horizon.webp",
+ ("conta-corrente-emocional","6.2","Conta Corrente Emocional","Construir confiança e presença nas relações.",S+"temazcal-3.webp",
   "Em todas as relações existe uma conta corrente invisível. Não é feita de dinheiro, mas de confiança. O conceito, de Stephen Covey, ajuda a perceber o valor da credibilidade e da presença verdadeira.",
   [("heart","Depósitos","Cumprir uma promessa, escutar com atenção, agir com empatia, pedir desculpas com sinceridade, elogiar com honestidade."),("chat","Saques","Prometer e não cumprir, reagir com raiva, ironia ou indiferença, fechar-se emocionalmente."),("people","Consigo mesmo","A conta também existe com você: cumprir o que promete a si mesmo é a base do respeito próprio.")],
   ["Com quais três pessoas o seu saldo emocional está positivo?","Com quais três pessoas a conta precisa de um depósito?","Qual compromisso você pode assumir hoje para fortalecer essas relações?"],
