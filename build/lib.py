@@ -153,12 +153,12 @@ def page(slug, title, desc, body, back_key, origem, og_image="/assets/img/site/h
 <link rel="icon" href="/assets/img/brand/symbol-white.png"><link rel="preload" href="/assets/fonts/TT_Octosquares_Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/iw.css?v=3"></head>
+<link rel="stylesheet" href="/assets/iw.css?v=4"></head>
 <body><div class="curtain"><img src="/assets/img/brand/symbol-white.png" alt=""></div><div class="progress"></div>
-<nav class="bar"><a href="{back}"><img src="/assets/img/brand/logo-h-white.png" alt="Iron Week"></a><a class="back" href="{back}">{BACK}<span>{E(bname)}</span></a></nav>
+<nav class="bar"><a href="{back}"><img src="/assets/img/brand/logo-h-white-r.png" alt="Iron Week®"></a><a class="back" href="{back}">{BACK}<span>{E(bname)}</span></a></nav>
 <main>{body}</main>
-<footer class="foot"><div class="wrap"><img src="/assets/img/brand/logo-h-white.png" alt="Iron Week"><span>Eco Hotel Oceanomare · Rio Vermelho · Florianópolis · SC</span><a href="{sc('home')}">Voltar para a Comunidade Iron Week ↗</a></div></footer>
-{st}<script src="/assets/iw.js?v=3" defer></script></body></html>'''
+<footer class="foot"><div class="wrap"><img src="/assets/img/brand/logo-h-white-r.png" alt="Iron Week®"><span>Eco Hotel Oceanomare · Rio Vermelho · Florianópolis · SC<br>Iron Week® é marca registrada.</span><a href="{sc('home')}">Voltar para a Comunidade Iron Week ↗</a></div></footer>
+{st}<script src="/assets/iw.js?v=4" defer></script></body></html>'''
 
 def write(slug, html_):
     path = os.path.join(os.path.dirname(__file__), "..", "public", slug.strip("/"), "index.html")

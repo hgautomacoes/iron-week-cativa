@@ -49,7 +49,7 @@ def card(name, num, title, sub, body, chips, cta, image, pos="center", size=(900
     ch = "".join(f'<span class="chip">{E(c)}</span>' for c in chips)
     t = "<br>".join(E(x) for x in title.split("\n"))
     doc = f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{CSS % (w,h,pos,tp,120,4)}</style></head><body>
-<div class="c"><img class="bg" src="file://{PUB}{image}"></div><img class="logo" src="file://{PUB}/assets/img/brand/logo-h-white.png">
+<div class="c"><img class="bg" src="file://{PUB}{image}"></div><img class="logo" src="file://{PUB}/assets/img/brand/logo-h-white-r.png">
 <div class="box"><div class="num">{E(num)}</div><h1>{t}</h1><h2>{E(sub)}</h2>{f"<p>{E(body)}</p>" if body else ""}{f'<div class="chips">{ch}</div>' if ch else ""}{f'<span class="cta">{E(cta)} {ARROW}</span>' if cta else ""}</div><div class="frame"></div></body></html>'''
     return render(name, doc, w, h)
 
@@ -59,7 +59,7 @@ def banner(name, num, title, sub, feats, image, pos="center", size=(1500,1000)):
     fs = "".join(f'<div class="feat">{icon_svg(ic)}<b>{E(a)}</b><span>{E(b)}</span></div>' for ic,a,b in feats)
     ml = max(len(x) for x in title.split("\n")); tp = int(min(150, 860/(ml*0.76)))
     doc = f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{CSS % (w,h,pos,100,tp,len(feats))}</style></head><body class="ban">
-<div class="c"><img class="bg" src="file://{PUB}{image}"></div><img class="logo" src="file://{PUB}/assets/img/brand/logo-h-white.png">
+<div class="c"><img class="bg" src="file://{PUB}{image}"></div><img class="logo" src="file://{PUB}/assets/img/brand/logo-h-white-r.png">
 <div class="box"><div class="num">{E(num)}</div><h1>{t}</h1><h2>{E(sub)}</h2></div><div class="feats">{fs}</div></body></html>'''
     return render(name, doc, w, h)
 
