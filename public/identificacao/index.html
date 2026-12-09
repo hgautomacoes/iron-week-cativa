@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Iron Week® · Identificação da Comunidade</title>
+<meta name="description" content="Identifique sua edição do Iron Week e libere seus acessos na Comunidade Iron Week.">
+<meta name="theme-color" content="#f4f1eb">
+<meta property="og:title" content="Iron Week® · Identificação da Comunidade">
+<meta property="og:description" content="Sua jornada na comunidade começa aqui. Identifique sua edição e libere seus acessos.">
+<meta property="og:image" content="/assets/img/edicoes/3Mai2025F-6.webp">
+<link rel="icon" href="/assets/img/brand/symbol-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Octosquares";src:url(/assets/fonts/TT_Octosquares_Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Octosquares";src:url(/assets/fonts/TT_Octosquares_Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --acid:#e7ff00;--forest:#325243;--forest2:#24392f;--ink:#131a16;--paper:#f4f1eb;--paper2:#ebe6dc;
+  --sand:#a19888;--line:rgba(50,82,67,.16);--txt:#2b3530;--mute:#66726b;
+  --ease:cubic-bezier(.22,.8,.2,1);--r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--txt);font-family:Manrope,system-ui,sans-serif;font-weight:500;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--acid);color:var(--ink)}
+h1,h2,h3,.oct{font-family:Octosquares,"Chakra Petch",sans-serif;font-weight:400;line-height:1.04;letter-spacing:-.01em}
+.oct-clip{clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)}
+
+/* barra */
+.bar{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(18px,4vw,44px);transition:background .4s,box-shadow .4s}
+.bar.solid{background:rgba(244,241,235,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.bar img{height:19px;width:auto;transition:filter .4s}
+.bar .logo-dark{display:none}
+.bar.solid .logo-light{display:none}.bar.solid .logo-dark{display:block}
+.bar a.cta{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:999px;background:var(--acid);color:var(--ink);transition:transform .3s var(--ease),box-shadow .3s}
+.bar a.cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(231,255,0,.35)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:var(--forest2);color:#fff}
+.mosaic{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:8px;padding:8px}
+.mosaic figure{position:relative;overflow:hidden;border-radius:16px;opacity:0;transform:scale(1.06);animation:tile 1.4s var(--ease) forwards}
+.mosaic figure:nth-child(1){grid-row:span 2;animation-delay:.05s}
+.mosaic figure:nth-child(2){animation-delay:.18s}.mosaic figure:nth-child(3){animation-delay:.3s}
+.mosaic figure:nth-child(4){animation-delay:.42s}.mosaic figure:nth-child(5){animation-delay:.54s}
+.mosaic img{width:100%;height:100%;object-fit:cover;animation:drift 22s ease-in-out infinite alternate}
+.mosaic figure:nth-child(even) img{animation-direction:alternate-reverse}
+@keyframes tile{to{opacity:1;transform:none}}
+@keyframes drift{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.12) translate(-2%,-2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,26,22,.88) 0%,rgba(19,26,22,.62) 45%,rgba(19,26,22,.12) 80%),linear-gradient(180deg,rgba(19,26,22,0) 50%,rgba(19,26,22,.7) 100%);pointer-events:none}
+@media (max-width:900px){.hero::after{background:linear-gradient(180deg,rgba(19,26,22,.25) 0%,rgba(19,26,22,.55) 45%,rgba(19,26,22,.94) 100%)}}
+.hero .in{position:relative;z-index:2;width:min(1180px,100% - 40px);margin:0 auto;padding:140px 0 clamp(48px,8vh,90px)}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--acid)}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-size:clamp(46px,9vw,118px);margin:18px 0 20px;text-transform:uppercase}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top}
+.hero h1 .w span{display:inline-block;transform:translateY(105%);animation:up 1s var(--ease) forwards}
+.hero h1 em{font-style:normal;color:var(--acid)}
+@keyframes up{to{transform:none}}
+.hero p{max-width:54ch;font-size:clamp(16px,1.6vw,19px);color:#e6ebe4;opacity:0;animation:fade .9s .9s var(--ease) forwards}
+.hero .go{margin-top:30px;display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:15px;padding:17px 26px;border-radius:999px;background:var(--paper);color:var(--forest);opacity:0;animation:fade .9s 1.1s var(--ease) forwards;transition:transform .3s var(--ease),background .3s}
+.hero .go:hover{transform:translateY(-3px);background:var(--acid);color:var(--ink)}
+.hero .go i{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--forest);color:var(--acid);font-style:normal;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* seções */
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}
+section{position:relative}
+.why{padding:clamp(70px,10vw,120px) 0 30px}
+.why .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.why h2{font-size:clamp(32px,4.8vw,58px);color:var(--forest);margin:16px 0 20px}
+.why h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--acid) 62%)}
+.why p{color:var(--mute);font-size:17px;max-width:58ch}
+.why .pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{font-size:13px;font-weight:700;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--forest)}
+.why .pic{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -30px rgba(36,57,47,.45)}
+.why .pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s var(--ease)}
+.why .pic.on img{transform:scale(1)}
+.why .pic .badge{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(244,241,235,.92);backdrop-filter:blur(8px);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--forest);font-weight:700;display:flex;gap:12px;align-items:center}
+.why .pic .badge b{font-family:Octosquares;font-weight:400;font-size:26px;color:var(--forest)}
+
+/* formulário */
+.form-sec{padding:clamp(50px,8vw,100px) 0 clamp(80px,10vw,130px)}
+.card{background:#fff;border-radius:28px;box-shadow:0 40px 90px -50px rgba(36,57,47,.5),0 0 0 1px var(--line);overflow:hidden;display:grid;grid-template-columns:.8fr 1.2fr}
+.card aside{background:var(--forest);color:#fff;padding:clamp(28px,4vw,48px);position:relative;overflow:hidden}
+.card aside::before{content:"";position:absolute;width:420px;height:420px;right:-160px;bottom:-160px;background:url(/assets/img/brand/symbol-white.png) center/contain no-repeat;opacity:.06;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.card aside h2{font-size:clamp(30px,3.6vw,44px);margin:16px 0 18px;text-transform:uppercase}
+.card aside p{color:#d5ddd6;font-size:15.5px}
+.steps{list-style:none;margin-top:30px;display:grid;gap:12px;position:relative;z-index:1}
+.steps li{display:flex;gap:14px;align-items:center;padding:13px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.12);color:#cfd8d1;font-size:14.5px;font-weight:700;transition:all .45s var(--ease)}
+.steps li b{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:rgba(255,255,255,.08);font-family:Octosquares;font-weight:400;font-size:14px;color:#fff;transition:all .45s var(--ease);flex:none}
+.steps li.active{background:rgba(231,255,0,.1);border-color:rgba(231,255,0,.5);color:#fff}
+.steps li.active b{background:var(--acid);color:var(--ink)}
+.steps li.done b{background:#fff;color:var(--forest)}
+.steps li.done b::after{content:"✓"}
+.steps li.done b span{display:none}
+.card form{padding:clamp(26px,4vw,50px)}
+.q{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--forest);display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.q span{font-family:Octosquares;font-weight:400;letter-spacing:0;font-size:15px;color:var(--sand)}
+.hint{color:var(--mute);font-size:14.5px;margin-bottom:16px}
+.year{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.year button{font-size:13px;font-weight:800;padding:8px 16px;border-radius:999px;border:1px solid var(--line);color:var(--forest);transition:all .3s var(--ease)}
+.year button.on{background:var(--forest);color:#fff;border-color:var(--forest)}
+.year button:hover:not(.on){border-color:var(--forest)}
+.eds{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;min-height:150px}
+.ed{position:relative;text-align:left;padding:16px 16px 15px 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--paper);transition:transform .35s var(--ease),border-color .3s,background .3s,box-shadow .35s;opacity:0;transform:translateY(10px);animation:fade .5s var(--ease) forwards}
+.ed:hover{transform:translateY(-3px);border-color:var(--forest);box-shadow:0 14px 26px -18px rgba(36,57,47,.6)}
+.ed strong{display:block;font-family:Octosquares;font-weight:400;font-size:17px;color:var(--forest);line-height:1.15}
+.ed small{display:block;margin-top:5px;font-size:12.5px;font-weight:700;color:var(--mute);letter-spacing:.02em}
+.ed .tick{position:absolute;top:12px;right:12px;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;color:transparent;transition:all .3s var(--ease)}
+.ed.sel{background:var(--forest);border-color:var(--forest);box-shadow:0 18px 30px -18px rgba(36,57,47,.8)}
+.ed.sel strong{color:#fff}.ed.sel small{color:#cbd6cf}
+.ed.sel .tick{background:var(--acid);border-color:var(--acid);color:var(--ink);transform:scale(1.08)}
+.ed.next small::after{content:" · em breve";color:var(--forest)}
+.ed.sel.next small::after{color:var(--acid)}
+.sep{height:1px;background:var(--line);margin:30px 0 26px}
+.field{position:relative}
+.field input{width:100%;font:inherit;font-size:17px;font-weight:600;color:var(--ink);padding:24px 18px 10px;border-radius:16px;border:1.5px solid var(--line);background:var(--paper);outline:none;transition:border-color .3s,box-shadow .3s,background .3s}
+.field label{position:absolute;left:19px;top:17px;font-size:16px;color:var(--mute);pointer-events:none;transition:all .25s var(--ease)}
+.field input:focus,.field input:not(:placeholder-shown){background:#fff}
+.field input:focus{border-color:var(--forest);box-shadow:0 0 0 4px rgba(50,82,67,.12)}
+.field input:focus+label,.field input:not(:placeholder-shown)+label{top:8px;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.field.err input{border-color:#c2412d;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.feedback{min-height:24px;margin-top:12px;font-size:14px;font-weight:700;color:#c2412d}
+.send{margin-top:8px;width:100%;position:relative;overflow:hidden;display:flex;justify-content:center;align-items:center;gap:12px;padding:19px 24px;border-radius:16px;background:var(--forest);color:#fff;font-weight:800;font-size:16px;letter-spacing:.02em;transition:transform .3s var(--ease),box-shadow .3s,background .3s}
+.send::before{content:"";position:absolute;inset:0;background:var(--acid);transform:translateX(-101%);transition:transform .5s var(--ease)}
+.send:hover::before{transform:none}
+.send:hover{color:var(--ink);box-shadow:0 18px 34px -16px rgba(50,82,67,.7);transform:translateY(-2px)}
+.send span,.send i{position:relative;font-style:normal}
+.send .spin{display:none;width:18px;height:18px;border-radius:50%;border:2.5px solid currentColor;border-right-color:transparent;animation:spin .7s linear infinite}
+.send.loading .spin{display:block}.send.loading i{display:none}
+.send:disabled{pointer-events:none;opacity:.85}
+.legal{margin-top:16px;font-size:12.5px;color:var(--mute);text-align:center}
+
+/* faq */
+.faq{padding:0 0 clamp(70px,9vw,110px)}
+.faq h3{font-size:clamp(24px,2.6vw,32px);color:var(--forest);margin-bottom:18px}
+.qa{border-top:1px solid var(--line)}
+.qa:last-child{border-bottom:1px solid var(--line)}
+.qa button{width:100%;text-align:left;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 2px;font-weight:800;font-size:16.5px;color:var(--forest)}
+.qa button i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);transition:transform .4s var(--ease),background .3s;flex:none}
+.qa.open button i{transform:rotate(45deg);background:var(--acid);border-color:var(--acid)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{padding:0 2px 22px;color:var(--mute);max-width:72ch}
+
+footer{background:var(--forest2);color:#c7d1ca;padding:34px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:17px;width:auto}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.on{opacity:1;transform:none}
+
+/* sucesso */
+.ok{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(19,26,22,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .45s var(--ease)}
+.ok.show{opacity:1;pointer-events:auto}
+.ok .box{width:min(520px,100%);background:var(--paper);border-radius:28px;padding:clamp(30px,5vw,46px);text-align:center;transform:translateY(30px) scale(.96);transition:transform .6s var(--ease);position:relative;overflow:hidden}
+.ok.show .box{transform:none}
+.ok svg{width:92px;height:92px;margin:0 auto 22px}
+.ok svg circle{stroke:var(--forest);stroke-width:3;fill:none;stroke-dasharray:252;stroke-dashoffset:252}
+.ok svg path{stroke:var(--forest);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.ok.show svg circle{animation:draw .8s .2s var(--ease) forwards}
+.ok.show svg path{animation:draw .5s .85s var(--ease) forwards}
+.ok svg .bg{fill:var(--acid);transform-origin:center;transform:scale(0)}
+.ok.show svg .bg{animation:pop .5s .75s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{transform:scale(1)}}
+.ok h3{font-size:clamp(26px,3.4vw,34px);color:var(--forest);text-transform:uppercase}
+.ok p{color:var(--mute);margin:14px auto 0;max-width:40ch}
+.ok .sum{margin:20px auto 0;display:inline-flex;flex-direction:column;gap:2px;padding:12px 18px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:13.5px;color:var(--forest);font-weight:700}
+.ok .bar10{height:4px;border-radius:4px;background:var(--line);margin:22px auto 0;max-width:260px;overflow:hidden}
+.ok .bar10 i{display:block;height:100%;width:100%;background:var(--forest);transform:scaleX(0);transform-origin:0 50%}
+.ok.show .bar10 i{transition:transform 10s linear;transform:scaleX(1)}
+.ok .back{margin-top:24px;display:inline-flex;gap:10px;align-items:center;padding:16px 24px;border-radius:999px;background:var(--forest);color:#fff;font-weight:800;transition:transform .3s var(--ease),background .3s,color .3s}
+.ok .back:hover{background:var(--acid);color:var(--ink);transform:translateY(-2px)}
+.ok .x{position:absolute;top:14px;right:16px;width:36px;height:36px;border-radius:50%;font-size:20px;color:var(--mute)}
+.ok .x:hover{background:#fff}
+
+@media (max-width:900px){
+  .why .grid,.card{grid-template-columns:1fr}
+  .why .pic{aspect-ratio:16/11}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr 1fr}
+  .mosaic figure:nth-child(1){grid-column:span 2;grid-row:auto}
+  .mosaic figure:nth-child(5){display:none}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .steps li{flex-direction:column;text-align:center;gap:8px;font-size:12px;padding:12px 8px}
+}
+@media (max-width:520px){.eds{grid-template-columns:1fr}.bar a.cta{padding:10px 14px;font-size:11px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a href="#topo" aria-label="Iron Week">
+    <img class="logo-light" src="/assets/img/brand/logo-h-white-r.png" alt="Iron Week®">
+    <img class="logo-dark" src="/assets/img/brand/logo-dark-r.png" alt="Iron Week®">
+  </a>
+  <a class="cta" href="#identificar">Identificar edição</a>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="mosaic" aria-hidden="true">
+      <figure><img src="/assets/img/edicoes/3Mai2025F-6.webp" alt=""></figure>
+      <figure><img src="/assets/img/edicoes/10Abr2026M-4.webp" alt=""></figure>
+      <figure><img src="/assets/img/edicoes/9Mar2026F-6.webp" alt=""></figure>
+      <figure><img src="/assets/img/edicoes/5Ago2025M-7.webp" alt=""></figure>
+      <figure><img src="/assets/img/edicoes/1Dez2024M-7.webp" alt=""></figure>
+    </div>
+    <div class="in">
+      <span class="kicker">Comunidade Iron Week</span>
+      <h1 aria-label="A jornada continua."><span class="w"><span>A</span></span> <span class="w"><span style="animation-delay:.12s">jornada</span></span><br><span class="w"><span style="animation-delay:.24s"><em>continua.</em></span></span></h1>
+      <p>Seu lugar na comunidade começa quando sua edição é reconhecida. Leva menos de um minuto: escolha sua imersão, confirme o e-mail da Cativa e seus acessos são liberados.</p>
+      <a class="go" href="#identificar">Começar identificação <i>↓</i></a>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap grid">
+      <div class="rv">
+        <span class="kicker" style="color:var(--forest)">Por que identificar</span>
+        <h2>A imersão termina. <em>O vínculo, não.</em></h2>
+        <p>A comunidade é o lugar onde a experiência continua: reencontros com quem viveu a mesma edição, conteúdos do Método Iron, ativações e a linguagem comum que nasceu nos dias de Oceanomare. A identificação conecta seu perfil aos espaços certos.</p>
+        <div class="pill-row"><span class="pill">Grupo da sua edição</span><span class="pill">Feed da comunidade</span><span class="pill">Ferramentas Iron</span><span class="pill">Encontros e ativações</span></div>
+      </div>
+      <figure class="pic rv" id="pic">
+        <img src="/assets/img/edicoes/3Mai2025F-2.webp" alt="Participantes de uma edição do Iron Week reunidos" loading="lazy">
+        <figcaption class="badge"><b>2</b> passos rápidos para liberar sua entrada na comunidade</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="form-sec" id="identificar">
+    <div class="wrap">
+      <div class="card rv">
+        <aside>
+          <span class="kicker">Identificação</span>
+          <h2>Ative seus acessos.</h2>
+          <p>Essas informações localizam seu perfil na Cativa e iniciam a liberação automática da comunidade.</p>
+          <ol class="steps" id="steps">
+            <li class="active" data-s="1"><b><span>01</span></b>Sua edição</li>
+            <li data-s="2"><b><span>02</span></b>Seu e-mail</li>
+            <li data-s="3"><b><span>03</span></b>Acesso liberado</li>
+          </ol>
+        </aside>
+
+        <form id="form" novalidate>
+          <div class="q"><span>01</span> De qual edição você participou?</div>
+          <p class="hint">Se você ainda vai viver sua imersão, escolha a edição de 2027 em que está inscrito.</p>
+          <div class="year" id="years" role="tablist" aria-label="Ano da edição"></div>
+          <div class="eds" id="eds" role="radiogroup" aria-label="Edições"></div>
+
+          <div class="sep"></div>
+
+          <div class="q"><span>02</span> Qual é o seu e-mail cadastrado na Cativa?</div>
+          <p class="hint">Use o mesmo e-mail com que você criou sua conta na comunidade.</p>
+          <div class="field" id="fEmail">
+            <input id="email" type="email" inputmode="email" autocomplete="email" placeholder=" " required>
+            <label for="email">Seu e-mail da Cativa</label>
+          </div>
+
+          <div class="feedback" id="feedback" role="alert" aria-live="polite"></div>
+          <button class="send" id="send" type="submit"><span>Enviar identificação</span><i>↗</i><b class="spin" aria-hidden="true"></b></button>
+          <p class="legal">Seus dados são usados apenas para organizar seus acessos na Comunidade Iron Week®.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap rv">
+      <h3>Dúvidas rápidas</h3>
+      <div class="qa"><button type="button" aria-expanded="false">Quanto tempo leva para liberar meu acesso? <i>+</i></button><div class="ans"><div><p>Em geral, até 10 segundos depois do envio. Volte para a comunidade e atualize a página para ver os novos espaços.</p></div></div></div>
+      <div class="qa"><button type="button" aria-expanded="false">Não lembro qual e-mail usei na Cativa. <i>+</i></button><div class="ans"><div><p>Abra a comunidade, clique na sua foto de perfil e confira o e-mail da conta. É ele que deve ser informado aqui, para que seu perfil seja localizado corretamente.</p></div></div></div>
+      <div class="qa"><button type="button" aria-expanded="false">Participei de mais de uma edição. Qual escolho? <i>+</i></button><div class="ans"><div><p>Escolha a primeira edição que você viveu. Depois de identificado, o acesso às demais edições pode ser ajustado com a equipe Iron Week.</p></div></div></div>
+      <div class="qa"><button type="button" aria-expanded="false">Enviei e nada mudou. E agora? <i>+</i></button><div class="ans"><div><p>Atualize a página da comunidade. Se depois de alguns minutos o acesso continuar pendente, confira se o e-mail foi digitado corretamente e envie a identificação novamente.</p></div></div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/img/brand/logo-h-white-r.png" alt="Iron Week®">
+    <span>Comunidade Iron Week® · Identificação inicial · Iron Week® é marca registrada.</span>
+  </div>
+</footer>
+
+<div class="ok" id="ok" role="dialog" aria-modal="true" aria-labelledby="okT" aria-hidden="true">
+  <div class="box" tabindex="-1">
+    <button class="x" id="okX" type="button" aria-label="Fechar">×</button>
+    <svg viewBox="0 0 92 92" aria-hidden="true"><circle class="bg" cx="46" cy="46" r="34"/><circle cx="46" cy="46" r="40"/><path d="M30 47 l11 11 l22 -24"/></svg>
+    <h3 id="okT">Identificação recebida.</h3>
+    <div class="sum" id="okSum"></div>
+    <p>Seus acessos estão sendo liberados agora. Em até 10 segundos, volte para a comunidade e atualize a página.</p>
+    <div class="bar10"><i></i></div>
+    <a class="back" href="https://ironweek.app.cativa.digital/group/e8a3802f-3f08-42e9-6404-08de625d5c00">Voltar à comunidade ↗</a>
+  </div>
+</div>
+
+<script>
+const WEBHOOK_URL='https://hook.us2.make.com/n3pp1o5a5hhada62lq3uc4wh8x5u5nhi';
+/* Os rótulos são enviados exatamente como estão escritos: a planilha do Make depende deles. */
+const EDITIONS=[
+ {y:'2024',label:'Embaixadores - Imersão Inaugural',sub:'Edição 01 · Oceanomare'},
+ {y:'2025',label:'Imersão Março 2025 - Feminina',sub:'Edição 02 · Oceanomare'},
+ {y:'2025',label:'Imersão Maio 2025 - Feminina',sub:'Edição 03 · Oceanomare'},
+ {y:'2025',label:'Imersão Maio 2025 - Masculina',sub:'Edição 04 · Oceanomare'},
+ {y:'2025',label:'Imersão Agosto 2025 - Masculina',sub:'Edição 05 · Oceanomare'},
+ {y:'2025',label:'Imersão Setembro 2025 - Feminina',sub:'Edição 06 · Oceanomare'},
+ {y:'2025',label:'Imersão Outubro 2025 - Masculina',sub:'Edição 07 · Oceanomare'},
+ {y:'2025',label:'Imersão Outubro 2025 - Feminina',sub:'Edição 08 · Oceanomare'},
+ {y:'2026',label:'Imersão Março 2026 - Feminina',sub:'Edição 09 · Oceanomare'},
+ {y:'2026',label:'Imersão Abril 2026 - Masculina',sub:'Edição 10 · Oceanomare'},
+ {y:'2026',label:'Imersão Maio 2026 - Feminina',sub:'Edição 11 · Oceanomare'},
+ {y:'2026',label:'Imersão Junho 2026 - Mista',sub:'Edição 12 · Oceanomare'},
+ {y:'2026',label:'Imersão Agosto 2026 - Masculina',sub:'Edição 13 · Oceanomare'},
+ {y:'2026',label:'Imersão Outubro 2026',sub:'Edição 14 · Oceanomare'},
+ {y:'2026',label:'Imersão Dezembro 2026',sub:'Edição 15 · Oceanomare'},
+ {y:'2027',label:'Imersão Fevereiro 2027 - Mista',sub:'25 a 28 de fevereiro · Oceanomare',next:1},
+ {y:'2027',label:'Imersão Março 2027 - Feminina',sub:'18 a 21 de março · Oceanomare',next:1},
+ {y:'2027',label:'Imersão Maio 2027 - Masculina',sub:'13 a 16 de maio · Oceanomare',next:1}
+];
+const $=s=>document.querySelector(s);
+let selected='',year='2026';
+const years=[...new Set(EDITIONS.map(e=>e.y))];
+const yWrap=$('#years'),eWrap=$('#eds');
+years.forEach(y=>{const b=document.createElement('button');b.type='button';b.textContent=y;b.setAttribute('role','tab');b.onclick=()=>{year=y;render()};yWrap.appendChild(b)});
+function render(){
+  [...yWrap.children].forEach(b=>{const on=b.textContent===year;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+  eWrap.innerHTML='';
+  EDITIONS.filter(e=>e.y===year).forEach((e,i)=>{
+    const b=document.createElement('button');b.type='button';b.className='ed'+(e.next?' next':'')+(e.label===selected?' sel':'');
+    b.setAttribute('role','radio');b.setAttribute('aria-checked',e.label===selected);b.style.animationDelay=(i*.05)+'s';
+    b.innerHTML=`<strong>${e.label.replace(/^Imersão /,'').replace(' - ',' · ')}</strong><small>${e.sub}</small><span class="tick">✓</span>`;
+    b.onclick=()=>{selected=e.label;$('#feedback').textContent='';render();step(2);setTimeout(()=>{if(!$('#email').value)$('#email').focus({preventScroll:true})},250)};
+    eWrap.appendChild(b);
+  });
+}
+render();
+function step(n){document.querySelectorAll('#steps li').forEach(li=>{const s=+li.dataset.s;li.classList.toggle('active',s===n);li.classList.toggle('done',s<n)})}
+$('#email').addEventListener('input',()=>{$('#fEmail').classList.remove('err');$('#feedback').textContent=''});
+
+$('#form').addEventListener('submit',async ev=>{
+  ev.preventDefault();
+  const fb=$('#feedback'),btn=$('#send'),email=$('#email').value.trim().toLowerCase();
+  fb.textContent='';
+  if(!selected){fb.textContent='Selecione a edição da qual você participou.';eWrap.scrollIntoView({behavior:'smooth',block:'center'});return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){fb.textContent='Informe um e-mail válido, o mesmo cadastrado na Cativa.';$('#fEmail').classList.remove('err');void $('#fEmail').offsetWidth;$('#fEmail').classList.add('err');$('#email').focus();return}
+  const payload={edicao_novo_membro_cativa:selected,email_novo_membro_cativa:email};
+  btn.disabled=true;btn.classList.add('loading');btn.querySelector('span').textContent='Enviando…';
+  try{
+    const r=await fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    if(!r.ok)throw new Error('Falha ao enviar');
+    step(3);
+    $('#okSum').innerHTML=`<span>${selected}</span><span style="font-weight:600;color:var(--mute)">${email}</span>`;
+    const ok=$('#ok');ok.classList.add('show');ok.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';ok.querySelector('.box').focus();
+    $('#form').reset();selected='';render();
+  }catch(e){
+    fb.textContent='Não foi possível enviar agora. Verifique sua conexão e tente novamente em instantes.';
+  }finally{
+    btn.disabled=false;btn.classList.remove('loading');btn.querySelector('span').textContent='Enviar identificação';
+  }
+});
+function closeOk(){const ok=$('#ok');ok.classList.remove('show');ok.setAttribute('aria-hidden','true');document.body.style.overflow='';step(1)}
+$('#okX').onclick=closeOk;$('#ok').addEventListener('click',e=>{if(e.target.id==='ok')closeOk()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeOk()});
+
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentElement;const o=q.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,#pic').forEach(el=>io.observe(el));
+const bar=$('#bar');addEventListener('scroll',()=>bar.classList.toggle('solid',scrollY>innerHeight*.75),{passive:true});
+</script>
+</body>
+</html>
