@@ -45,12 +45,50 @@ T = [  # slug, num, nome, subtítulo, imagem, lead, blocos(cards), passos/pergun
   ("O homem feliz é aquele que vive de acordo com sua natureza.","Aristóteles")),
 ]
 
+
+# Aprofundamento de cada ferramenta (Guia de Premissas / Apostila Iron Week)
+DEEP = {
+ "conta-corrente-emocional": [
+  ("O equilíbrio que cria conexão","Viver com inteligência emocional é administrar essa conta com consciência. Cada relação exige investimento constante, e os maiores ganhos da vida vêm do que se constrói em conjunto."),
+  ("Quando o saldo chega a zero","A cada saque, a confiança diminui. Quando o saldo zera, não há mais diálogo possível. Por isso pequenos depósitos diários valem mais que grandes gestos raros."),
+  ("No Iron Week","Nos treinos, nos silêncios, nas conversas à mesa e nas caminhadas, presença e respeito mútuo são os verdadeiros indicadores de riqueza.")],
+ "matriz-de-eisenhower": [
+  ("A armadilha da urgência","A maioria das pessoas vive presa entre os quadrantes I e III: apagando incêndios e respondendo às urgências dos outros. Ocupadas, mas não eficazes. Cansadas, mas não realizadas."),
+  ("No Iron Week se vive no Quadrante II","Do treino matinal à meditação ao entardecer, nada é emergencial, mas tudo é essencial. O propósito é aprender a escolher onde colocar atenção, energia e tempo."),
+  ("Dizer não para dizer sim","Gerir o tempo é gerir a si mesmo. E dizer sim ao que importa exige coragem para dizer não ao que distrai.")],
+ "efeito-michelangelo": [
+  ("Na psicologia","O termo descreve quando alguém nos vê melhor do que nós mesmos e, por acreditar nisso, nos ajuda a chegar lá. Relações também esculpem."),
+  ("No grupo","Quando alguém cai e outro o levanta, quando alguém é desafiado a continuar, quando surge um olhar de respeito mútuo: é ali que a escultura acontece."),
+  ("A precisão da intenção","A verdadeira arte não está na força do golpe, mas na precisão da intenção. Não há nada a acrescentar à alma, apenas muito a ser descoberto.")],
+ "palavras-integras": [
+  ("A força criadora do verbo","As palavras que usamos moldam a química do corpo e a arquitetura da mente. Dizer \"eu consigo\" ativa a ação; repetir \"não dá\" retrai a energia."),
+  ("Abracadabra","A antiga palavra vem do aramaico avra kehdabra: \"eu criarei conforme falo\". Cada frase é uma semente; cada diálogo, uma construção."),
+  ("Um dia de palavra consciente","Fale menos, escute mais e perceba o impacto do silêncio entre as frases. No Iron Week, cada palavra dita tem peso porque cria o ambiente onde a transformação acontece.")],
+ "oraculo-de-delfos": [
+  ("A revolução silenciosa","Acontece quando ninguém está vendo: no instante em que você decide cumprir a própria palavra, escolhe a calma em vez da raiva ou continua quando o corpo pede desistência."),
+  ("O guerreiro da paz","Dan Millman descreve o guerreiro que age com força sem violência, com poder sem ego, com disciplina e com amor. A dor, a dúvida e o fracasso tornam-se mestres."),
+  ("O verdadeiro oráculo","No topo do Monte Parnaso não há profecias, apenas silêncio. E nesse silêncio se descobre que o oráculo sempre esteve dentro de você.")],
+ "sete-dependencias": [
+  ("Hábitos sutis","Essas dependências não têm cheiro de vício nem rosto de vilão. Sequestram o foco, enfraquecem o caráter e adormecem a presença."),
+  ("Agir com 70%","Esperar o momento perfeito é a forma mais elegante de procrastinar. A ação cria clareza: quem espera o vento ideal nunca levanta as velas."),
+  ("Ouvir sem naufragar","Ulisses não destruiu as sereias: ouviu o canto sem se perder. É isso que uma pessoa desperta faz, escuta o mundo e permanece dona de si.")],
+ "divide-et-impera": [
+  ("Um campo de batalha por vez","Quem tenta resolver tudo ao mesmo tempo nada transforma de verdade. A sabedoria está em isolar os desafios e impedir que uma dificuldade contamine o resto da vida."),
+  ("O princípio da ordem interior","Levar o estresse do trabalho para casa, o medo para o treino, a culpa do passado para o presente: a desordem exterior é reflexo de uma desordem interior."),
+  ("Os papéis mudam, o caráter permanece","Ser integral não é ser perfeito, é estar inteiro em cada papel. A harmonia não nasce da igualdade de tempo, mas da qualidade de presença.")],
+ "ikigai": [
+  ("Eudaimonia e Ikigai","Se a Eudaimonia é o estado de harmonia interior, o Ikigai é o caminho que leva até lá. Aristóteles falava de areté, o cultivo das virtudes; os japoneses, de kaizen, o aperfeiçoamento constante."),
+  ("Quando as quatro forças se alinham","A vida ganha sentido e a felicidade aparece como consequência da integridade, não como meta perseguida."),
+  ("No Iron Week","As conversas, a natureza e o silêncio criam o espaço para revisitar essas quatro perguntas com honestidade, longe do ruído da rotina.")],
+}
+
 def build():
     P = {}
     # 6.1 visão geral
     tool_cards = [{"img":im,"k":num,"h":nome,"p":sub,"href":f"/ferramentas/{slug}/"} for slug,num,nome,sub,im,*_ in T]
     b = hero("6.1 · Ferramentas Iron", "Ferramentas para transformar percepção em <em>escolha</em>.", "O corpo produz experiência, a filosofia oferece linguagem e as ferramentas ajudam a levar o que foi percebido para a agenda, os hábitos e as relações. Cada uma pode ser aplicada no dia a dia, muito depois da imersão.", S+"varie-3.webp", ["8 ferramentas","Reflexões práticas","Apostila completa"], btn("Baixar a apostila (PDF)", PDF, "ghost", ARROW, True))
     b += section(head("A caixa de ferramentas", "Oito instrumentos do <em>Método Iron</em>.", "Escolha uma ferramenta e experimente a reflexão prática proposta. Não há ordem obrigatória.") + cards(tool_cards, 3))
+    b += section(head("A revolução silenciosa", "A excelência pessoal como a forma mais elevada de <em>revolução</em>.", "O mundo começa a melhorar quando pessoas suficientes decidem melhorar a si mesmas. Não com discursos grandiosos, mas com gestos consistentes. As ferramentas existem para isso.") + '<div class="chips stagger">' + "".join(f'<span class="chip">{x}</span>' for x in ["Leais","Saudáveis","Gratos","Gentis","Honestos","Resilientes","Generosos","Preparados","Focados","Disciplinados","Independentes","Determinados","Visionários","Responsáveis"]) + '</div>', "ink2")
     b += section(split("Material complementar", "A apostila Iron Week: um mapa em <em>constante movimento</em>.", "<p class='lead'>Uma coletânea viva de princípios, conceitos e práticas que emergiram das experiências de quem passou pelo Iron Week. Não é um manual fixo: foi elaborada para ser sentida antes de ser lida.</p>", S+"octogono-1.webp", extra=f'<div class="btns rv d3">{btn("Abrir a apostila", PDF, "primary", ARROW, True)}</div>'), "paper")
     b += bridge("7.3 · Iron 365", "Uma ferramenta por mês: o calendário anual para praticar o método o ano inteiro.", "Ver o ciclo anual", "/iron-365/ciclo-anual/", S+"usate-1.webp")
     b += nexts([("Método","O Método Iron",sc("metodo"),S+"octogono.webp"),("Iron 365","A prática contínua",sc("iron365"),S+"flavio-3.webp"),("Comunidade","Pratique junto",sc("comunidade"),S+"grupo-feminino.webp")])
@@ -61,6 +99,7 @@ def build():
         cols = 2 if len(blocks) in (4,) else 3
         b = hero(f"{num} · Ferramentas Iron", f"{nome}: <em>{(sub[0].lower() if not sub.startswith('Ulisses') else sub[0])+sub[1:-1]}</em>.", lead, im, short=True)
         b += section(head("Como funciona", f"{nome}, na <em>prática</em>.") + cards([{"icon":ic,"h":h,"p":p} for ic,h,p in blocks], cols))
+        b += section(head("Aprofundamento", f"{nome}, em <em>profundidade</em>.") + cards([{"k":f"0{k+1}","h":h,"p":p} for k,(h,p) in enumerate(DEEP[slug])], 3), "ink2")
         b += section('<div class="split"><div><p class="tag rv"><i></i>Reflexão prática</p><h2 class="words" style="margin-bottom:22px">Reserve alguns minutos e <em>escreva</em>.</h2><p class="lead rv d2">As perguntas não pedem respostas prontas. Pedem presença.</p></div><div>' + steps([(f"Pergunta {k+1}", x) for k,x in enumerate(qs)]) + '</div></div>', "paper")
         b += section(quote(q, who), "forest")
         others = [T[(i+1)%len(T)], T[(i+2)%len(T)]]
